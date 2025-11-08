@@ -1,0 +1,231 @@
+Skip to main content
+
+Thank you for visiting nature.com. You are using a browser version with
+limited support for CSS. To obtain the best experience, we recommend you use a
+more up to date browser (or turn off compatibility mode in Internet Explorer).
+In the meantime, to ensure continued support, we are displaying the site
+without styles and JavaScript.
+
+Advertisement
+
+[
+![Advertisement](//pubads.g.doubleclick.net/gampad/ad?iu=/285/nature.com/about&sz=728x90&pos=top;type=about;path=/nature-
+portfolio/editorial-policies/ai)
+](//pubads.g.doubleclick.net/gampad/jump?iu=/285/nature.com/about&sz=728x90&pos=top;type=about;path=/nature-
+portfolio/editorial-policies/ai)
+
+[ ![Nature Portfolio](https://media.springernature.com/full/nature-
+cms/uploads/product/nature-
+portfolio/header-99de53da3f573b8da51c96b5fd69b5a7.svg) ](/nature-portfolio)
+
+  * [ View all journals ](https://www.nature.com/siteindex)
+  * Search
+  * [Log in](https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/nature-portfolio/editorial-policies/ai)
+
+  1. [nature](/)
+  2. [nature portfolio](/nature-portfolio)
+  3. [editorial policies](/nature-portfolio/editorial-policies)
+  4. artificial intelligence (ai)
+
+  * [Editorial policies](/nature-portfolio/editorial-policies)
+
+[Editorial policies](javascript:; "show sub menu")
+
+  * [Authorship](/nature-portfolio/editorial-policies/authorship)
+  * [Competing interests](/nature-portfolio/editorial-policies/competing-interests)
+  * [Research Ethics](/nature-portfolio/editorial-policies/ethics-and-biosecurity)
+  * [Reporting standards and availability of data, materials, code and protocols](/nature-portfolio/editorial-policies/reporting-standards)
+  * [Image integrity and standards](/nature-portfolio/editorial-policies/image-integrity)
+  * [Plagiarism and duplicate publication](/nature-portfolio/editorial-policies/plagiarism)
+  * [Corrections, Retractions and Matters Arising](/nature-portfolio/editorial-policies/correction-and-retraction-policy)
+  * [Peer Review](/nature-portfolio/editorial-policies/peer-review)
+  * [Confidentiality](/nature-portfolio/editorial-policies/confidentiality)
+  * [Acknowledgements](/nature-portfolio/editorial-policies/acknowledgements)
+  * [Preprints & Conference Proceedings](/nature-portfolio/editorial-policies/preprints-and-conference-proceedings)
+  * [Press and embargo policies](/nature-portfolio/editorial-policies/press-and-embargo-policies)
+  * [Self archiving and license to publish](/nature-portfolio/editorial-policies/self-archiving-and-license-to-publish)
+  * [Appeals & Complaints](/nature-portfolio/editorial-policies/appealsandcomplaints)
+  * Artificial Intelligence (AI)
+  * [Collections, Guest Edited Collections, and Special Issues](/nature-portfolio/editorial-policies/collections-guesteditedcollections-specialissues)
+  * [Communicate with Respect](/nature-portfolio/editorial-policies/communicate-with-respect)
+  * [Clinical Research](/nature-portfolio/editorial-policies/clinical-research)
+
+# Artificial Intelligence (AI)
+
+Springer Nature is monitoring ongoing developments in this area closely and
+will review (and update) these policies as appropriate.
+
+  1. AI authorship
+  2. Generative AI images
+  3. AI use by peer reviewers
+  4. Editorial use
+
+## AI authorship
+
+Large Language Models (LLMs), such as ChatGPT, do not currently satisfy our
+[authorship](https://www.nature.com/nature-portfolio/editorial-
+policies/authorship) criteria. Notably an attribution of authorship carries
+with it accountability for the work, which cannot be effectively applied to
+LLMs.   Use of an LLM should be properly documented in the Methods section
+(and if a Methods section is not available, in a suitable alternative part) of
+the manuscript. The use of an LLM (or other AI-tool) for “AI assisted copy
+editing” purposes does not need to be declared. In this context, we define the
+term "AI assisted copy editing" as AI-assisted improvements to human-generated
+texts for readability and style, and to ensure that the texts are free of
+errors in grammar, spelling, punctuation and tone. These AI-assisted
+improvements may include wording and formatting changes to the texts, but do
+not include generative editorial work and autonomous content creation. In all
+cases, there must be human accountability for the final version of the text
+and agreement from the authors that the edits reflect their original work.
+
+## Generative AI images
+
+The fast moving area of generative AI image creation has resulted in novel
+legal copyright and research integrity issues. As publishers, we strictly
+follow existing copyright law and best practices regarding publication ethics.
+While legal issues relating to AI-generated images and videos remain broadly
+unresolved, Springer Nature journals are unable to permit its use for
+publication.
+
+Exceptions:
+
+  * Images/art obtained from agencies that we have contractual relationships with that have created images in a legally acceptable manner.
+  * Images and videos that are directly referenced in a piece that is specifically about AI and such cases will be reviewed on a case-by-case basis.
+  * The use of generative AI tools developed with specific sets of underlying scientific data that can be attributed, checked and verified for accuracy, provided that ethics, copyright and terms of use restrictions are adhered to.
+
+*All exceptions must be labelled clearly as generated by AI within the image field.
+
+As we expect things to develop rapidly in this field in the near future, we
+will review this policy regularly and adapt it if necessary.
+
+_Please note:_ Not all AI tools are generative. The use of non-generative
+machine learning tools to manipulate, combine or enhance existing images or
+figures should be disclosed in the relevant caption upon submission to allow a
+case-by-case review.
+
+## AI use by peer reviewers
+
+Peer reviewers play a vital role in scientific publishing. Their expert
+evaluations and recommendations guide editors in their decisions and ensure
+that published research is valid, rigorous, and credible. Editors select peer
+reviewers primarily because of their in-depth knowledge of the subject matter
+or methods of the work they are asked to evaluate. This expertise is
+invaluable and irreplaceable. Peer reviewers are accountable for the accuracy
+and views expressed in their reports, and the peer review process operates on
+a principle of mutual trust between authors, reviewers and editors. Despite
+rapid progress,  generative AI tools have considerable limitations: they can
+lack up-to-date knowledge and may produce nonsensical, biased or false
+information. Manuscripts may also include sensitive or proprietary information
+that should not be shared outside the peer review process. For these reasons
+we ask that, while Springer Nature explores providing our peer reviewers with
+access to safe AI tools,  peer reviewers do not upload manuscripts into
+generative AI tools.
+
+If any part of the evaluation of the claims made in the manuscript was in any
+way supported by an AI tool, we ask peer reviewers to declare the use of such
+tools transparently in the peer review report.
+
+## Editorial use
+
+Nature Portfolio journals occasionally use internal Springer Nature-developed
+artificial intelligence tools to support the generation of accessory content,
+such as summary points. These are always edited and fact-checked by the author
+and/or editor to meet Nature Portfolio publication standards. Any substantive
+use of artificial intelligence beyond accessory content will be declared on an
+individual article basis.  
+  
+Accessory content can include but is not limited to, key points, editorial
+summaries, glossary terms, plain language summaries and social media posts.
+
+## Search
+
+Search articles by subject, keyword or author
+
+Show results from All journals
+
+Search
+
+[ Advanced search ](/search/advanced)
+
+### Quick links
+
+  * [Explore articles by subject](/subjects)
+  * [Find a job](/naturecareers)
+  * [Guide to authors](/authors/index.html)
+  * [Editorial policies](/authors/editorial_policies/)
+
+Nature Portfolio
+
+## nature.com sitemap
+
+### About Nature Portfolio
+
+  * [About us](https://www.nature.com/npg_/company_info/index.html)
+  * [Press releases](https://www.nature.com/npg_/press_room/press_releases.html)
+  * [Press office](https://press.nature.com/)
+  * [Contact us](https://support.nature.com/support/home)
+
+### Discover content
+
+  * [Journals A-Z](https://www.nature.com/siteindex)
+  * [Articles by subject](https://www.nature.com/subjects)
+  * [protocols.io](https://www.protocols.io/)
+  * [Nature Index](https://www.natureindex.com/)
+
+### Publishing policies
+
+  * [Nature portfolio policies](https://www.nature.com/authors/editorial_policies)
+  * [Open access](https://www.nature.com/nature-research/open-access)
+
+### Author & Researcher services
+
+  * [Reprints & permissions](https://www.nature.com/reprints)
+  * [Research data](https://www.springernature.com/gp/authors/research-data)
+  * [Language editing](https://authorservices.springernature.com/language-editing/)
+  * [Scientific editing](https://authorservices.springernature.com/scientific-editing/)
+  * [Nature Masterclasses](https://masterclasses.nature.com/)
+  * [Research Solutions](https://solutions.springernature.com/)
+
+### Libraries & institutions
+
+  * [Librarian service & tools](https://www.springernature.com/gp/librarians/tools-services)
+  * [Librarian portal](https://www.springernature.com/gp/librarians/manage-your-account/librarianportal)
+  * [Open research](https://www.nature.com/openresearch/about-open-access/information-for-institutions)
+  * [Recommend to library](https://www.springernature.com/gp/librarians/recommend-to-your-library)
+
+### Advertising & partnerships
+
+  * [Advertising](https://partnerships.nature.com/product/digital-advertising/)
+  * [Partnerships & Services](https://partnerships.nature.com/)
+  * [Media kits](https://partnerships.nature.com/media-kits/)
+  * [Branded content](https://partnerships.nature.com/product/branded-content-native-advertising/)
+
+### Professional development
+
+  * [Nature Awards](https://www.nature.com/immersive/natureawards/index.html)
+  * [Nature Careers](https://www.nature.com/naturecareers/)
+  * [Nature Conferences](https://conferences.nature.com)
+
+### Regional websites
+
+  * [Nature Africa](https://www.nature.com/natafrica)
+  * [Nature China](http://www.naturechina.com)
+  * [Nature India](https://www.nature.com/nindia)
+  * [Nature Japan](https://www.natureasia.com/ja-jp)
+  * [Nature Middle East](https://www.nature.com/nmiddleeast)
+
+  * [Privacy Policy](https://www.nature.com/info/privacy)
+  * [Use of cookies](https://www.nature.com/info/cookies)
+  * Your privacy choices/Manage cookies 
+  * [Legal notice](https://www.nature.com/info/legal-notice)
+  * [Accessibility statement](https://www.nature.com/info/accessibility-statement)
+  * [Terms & Conditions](https://www.nature.com/info/terms-and-conditions)
+  * [Your US state privacy rights](https://www.springernature.com/ccpa)
+
+[ ![Springer Nature](/static/images/logos/sn-logo-white-ea63208b81.svg)
+](https://www.springernature.com/)
+
+(C) 2025 Springer Nature Limited
+
+![](https://verify.nature.com/verify/nature.png)
+
